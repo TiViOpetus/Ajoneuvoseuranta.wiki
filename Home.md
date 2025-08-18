@@ -2,7 +2,7 @@
 
 Sovelluksen tarkoituksena on tarjota Rasekon opettajille ja mahdollisesti opiskelijoille mahdollisuus seurata ajoneuvojen käyttöä.
 
-Auto-osastolla on käytössä työpöytä sovellus, jonka avulla opiskelijat ja henkilökunta voivat lainata autoja. Lisäksi Rasekolla on ns. fleet mananagement -sovellus, jonka avulla voidaan seurata ajoneuvojen reittejä ja sijaintia.
+Auto-osastolla on käytössä työpöytäsovellus, jonka avulla opiskelijat ja henkilökunta voivat lainata autoja. Lisäksi Rasekolla on ns. fleet mananagement -sovellus, jonka avulla voidaan seurata ajoneuvojen reittejä ja sijaintia. Nyt tehtävän sovelluksen avulla saadaan ajoneuvotietoja molemmista sovelluksista. Tehtävänämme on suunnitella prototyyppi, jonka avulla käyttöliittymää voidaan esitellä asiakkaalle.
 
 Asiakasvaatimukset
 Sovellus vaatii kirjautumisen.
