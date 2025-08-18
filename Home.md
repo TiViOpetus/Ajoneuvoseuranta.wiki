@@ -4,10 +4,11 @@ Sovelluksen tarkoituksena on tarjota Rasekon opettajille ja mahdollisesti opiske
 
 Auto-osastolla on käytössä työpöytäsovellus, jonka avulla opiskelijat ja henkilökunta voivat lainata autoja. Lisäksi Rasekolla on ns. fleet mananagement -sovellus, jonka avulla voidaan seurata ajoneuvojen reittejä ja sijaintia. Nyt tehtävän sovelluksen avulla saadaan ajoneuvotietoja molemmista sovelluksista. Tehtävänämme on suunnitella prototyyppi, jonka avulla käyttöliittymää voidaan esitellä asiakkaalle.
 
-Asiakasvaatimukset
+## Toiminnalliset vaatimukset
+
 Sovellus vaatii kirjautumisen.
 
-Sovellus näyttää listan ajossa olevista autoista, joiden tiedot näkyvät, kun autoa klikataan:
+Kirjautumisen jälkeen sovellus näyttää listan ajossa olevista autoista. Niiden yksityiskohtaisemmat tiedot tulevat näkyviin, kun autoa klikataan:
 
 * Auton merkki ja malli
 * Kuljettajan nimi
