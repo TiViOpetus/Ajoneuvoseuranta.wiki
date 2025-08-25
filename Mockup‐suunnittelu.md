@@ -1,4 +1,6 @@
-# Sovelluksen toimintaperiaatteiden esittelemiseksi asiakkaalle rakennettiin **Figma**-protyyppejä. 
+# Figma-prototyyppejä
+
+Sovelluksen toimintaperiaatteiden esittelemiseksi rakennettiin prototyyppejä, joiden perusteella asiakas pystyy arvioimaan sovelluksen logiikkaa ja tietosisältöjä ja ohjaamaan projektia haluamaansa suuntaan.
 
 Linkit prototyyppeihin löytyvät seuraavasta taulukosta:
 
